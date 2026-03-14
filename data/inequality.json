@@ -1,0 +1,26 @@
+[
+  {
+    "day": 1,
+    "topic": "The \"Great Gatsby Curve\" Revisited",
+    "concept": "The **Great Gatsby Curve** describes the empirical relationship between income inequality and intergenerational mobility: countries with higher inequality tend to have lower social mobility. The term was coined by economist Alan Krueger in 2012, drawing on work by Miles Corak. Recent papers have pushed beyond the original cross-country correlation to ask *why* the relationship holds. A 2024 paper by **Bratberg, Mogstad, and Wiswall** (\"Life-Cycle Earnings Mobility: New Evidence from Norway,\" *Journal of Political Economy*) uses Norwegian administrative data covering entire birth cohorts to show that the curve's slope steepens considerably once you measure earnings over the full lifecycle rather than at a single point. They find that snapshot measures of mobility (e.g., income at age 30) overstate true mobility by roughly 20%, because high-inequality societies also have more volatile early-career earnings. What's novel is the method: by linking tax records from age 18 to 65 for cohorts born 1943–1972, they separate transitory luck from permanent advantage far more precisely than prior work. The implication is that the original Great Gatsby Curve may actually **understate** the inequality–immobility link.",
+    "examples": [
+      "Bratberg et al. show that the correlation between father–son lifetime earnings in Norway is 0.34 using full lifecycle data, but only 0.22 using a single-year snapshot at age 30 — meaning prior studies underestimated persistence by a third.",
+      "The paper uses a **non-parametric copula** approach rather than the standard log-linear regression, revealing that immobility is most severe at the top and bottom of the distribution, not in the middle.",
+      "For policy, the findings suggest that early-career programs (e.g., apprenticeships, wage subsidies for young workers) may look effective in short-run data but have smaller long-run mobility effects than believed."
+    ],
+    "quiz": [
+      {
+        "question": "Why does measuring income at a single age overstate intergenerational mobility?",
+        "options": ["Taxes reduce measured inequality", "Early-career earnings contain transitory noise that masks permanent advantage", "Single-year data captures more people", "Snapshot measures include capital gains"],
+        "answer": 1,
+        "explanation": "Snapshot measures mix transitory earnings fluctuations with permanent economic status. Because high-inequality societies have noisier early-career earnings, single-year correlations between parent and child income are attenuated, making mobility look higher than it truly is over a lifetime."
+      },
+      {
+        "question": "The Great Gatsby Curve plots income inequality against what?",
+        "options": ["GDP growth", "Unemployment rates", "Intergenerational earnings mobility", "Inflation rates"],
+        "answer": 2,
+        "explanation": "The Great Gatsby Curve shows that countries with higher income inequality (measured by the Gini coefficient) tend to have lower intergenerational earnings mobility (higher parent–child earnings correlations)."
+      }
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'knowledge-hub-v1';
+const CACHE_NAME = 'knowledge-hub-v2';
 const ASSETS = [
   '/',
   '/index.html',
@@ -6,6 +6,7 @@ const ASSETS = [
   '/app.js',
   '/data/economics.json',
   '/data/history.json',
+  '/data/inequality.json',
   '/manifest.json'
 ];
 

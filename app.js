@@ -4,7 +4,8 @@
   const TOTAL_DAYS = 30;
   const HUBS = {
     economics: { file: 'data/economics.json', label: 'Economics' },
-    history: { file: 'data/history.json', label: 'European & UK History' }
+    history: { file: 'data/history.json', label: 'European & UK History' },
+    inequality: { file: 'data/inequality.json', label: 'Inequality Research' }
   };
 
   let state = {
