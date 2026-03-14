@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="KnowledgeHub">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>Knowledge Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Knowledge Hub</h1>
+    <div class="date" id="today-date"></div>
+  </header>
+
+  <nav class="hub-tabs" role="tablist">
+    <button class="tab active" role="tab" data-hub="economics" aria-selected="true">Economics</button>
+    <button class="tab" role="tab" data-hub="history" aria-selected="false">European &amp; UK History</button>
+  </nav>
+
+  <main id="content">
+    <div class="loading">Loading today's lesson...</div>
+  </main>
+
+  <footer>
+    <div class="day-nav">
+      <button id="prev-day" aria-label="Previous day">&larr; Previous</button>
+      <span id="day-indicator">Day 1 / 30</span>
+      <button id="next-day" aria-label="Next day">Next &rarr;</button>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

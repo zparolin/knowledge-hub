@@ -1,0 +1,722 @@
+[
+  {
+    "day": 1,
+    "topic": "The Congress of Vienna (1814-1815)",
+    "concept": "After Napoleon's defeat, European powers met in Vienna to redraw the map of Europe. Led by Austria's **Metternich**, the Congress aimed to restore monarchies, maintain a **balance of power**, and prevent future revolution. It created a relatively stable European order that lasted until 1914, though it suppressed nationalist and liberal movements.",
+    "examples": [
+      "France was treated leniently — restored to its pre-war borders with the Bourbon monarchy reinstated. The allies wanted a stable France, not a resentful one (contrast with the Treaty of Versailles 100 years later).",
+      "Poland was partitioned again among Russia, Prussia, and Austria. Polish nationalism was suppressed for over a century until independence in 1918.",
+      "The 'Concert of Europe' system of regular diplomatic meetings between great powers prevented a general European war for nearly 100 years."
+    ],
+    "quiz": [
+      {
+        "question": "What was the primary goal of the Congress of Vienna?",
+        "options": ["Spread democracy across Europe", "Restore the pre-Napoleonic order and maintain a balance of power", "Punish France severely", "Create a united European state"],
+        "answer": 1,
+        "explanation": "The Congress sought to restore legitimate monarchies, redraw borders for stability, and create a balance of power preventing any single state from dominating."
+      },
+      {
+        "question": "Who was the dominant diplomatic figure at the Congress of Vienna?",
+        "options": ["Napoleon Bonaparte", "Duke of Wellington", "Prince Metternich of Austria", "Tsar Alexander I"],
+        "answer": 2,
+        "explanation": "Metternich orchestrated the Congress, shaping the conservative order that suppressed liberalism and nationalism across Europe for decades."
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "topic": "The 1848 Revolutions — 'The Springtime of Peoples'",
+    "concept": "In 1848, revolutions erupted across Europe — France, the German states, Austrian Empire, Italy, and Hungary. Driven by **liberalism** (demanding constitutions), **nationalism** (seeking self-determination), and economic hardship, they briefly threatened the old order. Most were suppressed within a year, but they planted seeds for future change.",
+    "examples": [
+      "In France, King Louis-Philippe was overthrown and the Second Republic declared. Within four years, Louis-Napoleon (Napoleon's nephew) became Emperor Napoleon III — revolution came full circle.",
+      "In the Habsburg Empire, Hungarians under Kossuth declared independence, while Czechs and Italians also revolted. Austria crushed them all with Russian help, but the empire's vulnerability was exposed.",
+      "The Frankfurt Parliament attempted to unify Germany as a liberal constitutional state. It failed because the Prussian king refused the crown 'from the gutter' — unity would come later through war, not parliament."
+    ],
+    "quiz": [
+      {
+        "question": "What were the three main driving forces behind the 1848 revolutions?",
+        "options": ["Religion, trade, and monarchy", "Liberalism, nationalism, and economic grievances", "Colonialism, militarism, and alliances", "Industrialisation, urbanisation, and technology"],
+        "answer": 1,
+        "explanation": "The 1848 revolutions were fuelled by liberal demands for constitutions, nationalist desires for self-determination, and widespread economic hardship and food shortages."
+      },
+      {
+        "question": "Why did most 1848 revolutions ultimately fail?",
+        "options": ["The revolutionaries won everywhere", "Divisions among revolutionaries, military repression, and lack of working-class/middle-class unity", "Foreign powers supported the revolutions", "The economies recovered immediately"],
+        "answer": 1,
+        "explanation": "Revolutionaries were divided by class and national interests. Conservative forces regrouped, used military force, and exploited divisions to restore order."
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "topic": "The Unification of Italy (1859-1871)",
+    "concept": "Italy was unified (**Risorgimento**) from a patchwork of states dominated by Austria, the Pope, and the Bourbon dynasty. Key figures: **Cavour** (Piedmont's pragmatic prime minister), **Garibaldi** (romantic revolutionary), and **Mazzini** (ideological inspiration). Piedmont-Sardinia led unification through diplomacy and war.",
+    "examples": [
+      "Cavour allied with Napoleon III of France against Austria in 1859, gaining Lombardy. He was a master of Realpolitik — using French power while avoiding French domination.",
+      "Garibaldi's 'Expedition of the Thousand' in 1860 was extraordinary — 1,000 redshirted volunteers conquered the entire Kingdom of the Two Sicilies (southern Italy and Sicily).",
+      "Rome wasn't incorporated until 1870 when French troops protecting the Pope withdrew during the Franco-Prussian War. The Pope declared himself a 'prisoner in the Vatican' and refused to recognise Italy until 1929."
+    ],
+    "quiz": [
+      {
+        "question": "Who was the chief architect of Italian unification through diplomacy?",
+        "options": ["Garibaldi", "Mazzini", "Cavour", "Victor Emmanuel II"],
+        "answer": 2,
+        "explanation": "Count Cavour, Prime Minister of Piedmont-Sardinia, used diplomatic alliances (especially with France) and political manoeuvring to drive unification."
+      },
+      {
+        "question": "Why was Rome the last major territory added to unified Italy?",
+        "options": ["Romans opposed unification", "It was protected by French troops supporting the Pope", "It was part of Austria", "It was an independent republic"],
+        "answer": 1,
+        "explanation": "French troops garrisoned Rome to protect the Pope's temporal power. Only when France withdrew them during the Franco-Prussian War (1870) could Italy seize Rome."
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "topic": "The Unification of Germany (1864-1871)",
+    "concept": "Germany was unified under Prussian leadership by **Otto von Bismarck** through three wars: against Denmark (1864), Austria (1866), and France (1870-71). Bismarck used **Realpolitik** — pragmatic, power-based politics — rather than liberal idealism. The German Empire was proclaimed at Versailles in 1871.",
+    "examples": [
+      "Bismarck edited the 'Ems Telegram' to make it seem like the French ambassador had insulted the Prussian king, provoking France into declaring war — exactly as Bismarck planned.",
+      "The defeat of Austria at Königgrätz (1866) in just seven weeks demonstrated Prussian military superiority and excluded Austria from German affairs permanently.",
+      "The German Empire was proclaimed in the Hall of Mirrors at Versailles in January 1871 — a deliberate humiliation of France that would fuel resentment for decades."
+    ],
+    "quiz": [
+      {
+        "question": "Bismarck unified Germany primarily through:",
+        "options": ["Democratic elections", "Popular revolution", "Diplomatic manipulation and three calculated wars", "Peaceful negotiation"],
+        "answer": 2,
+        "explanation": "Bismarck engineered three wars — against Denmark, Austria, and France — each carefully designed to advance Prussian dominance and German unity."
+      },
+      {
+        "question": "Why was the proclamation of the German Empire at Versailles significant?",
+        "options": ["Versailles was in Germany", "It was a deliberate humiliation of defeated France", "It was the only available venue", "France invited them"],
+        "answer": 1,
+        "explanation": "Proclaiming the German Empire in the French royal palace was a calculated insult that symbolised French defeat and German triumph."
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "topic": "The British Empire at Its Height",
+    "concept": "By 1920, the **British Empire** covered roughly a quarter of the world's land and population — the largest empire in history. Built on naval power, trade, and colonialism, it spread the English language, common law, and parliamentary systems worldwide. Its legacy is deeply contested: economic development vs exploitation, institutional transfer vs cultural destruction.",
+    "examples": [
+      "India (the 'Jewel in the Crown') generated enormous wealth for Britain. The East India Company controlled India before the Crown took direct control after the 1857 Mutiny/Rebellion.",
+      "The 'Scramble for Africa' (1881-1914) saw Britain acquire vast territories including Nigeria, Kenya, South Africa, and Egypt — often through force, treaties of dubious legitimacy, and exploitation.",
+      "The British Empire helped defeat fascism in two world wars — Indian, African, Australian, Canadian, and Caribbean troops fought and died for the Allied cause, often receiving little recognition."
+    ],
+    "quiz": [
+      {
+        "question": "At its peak, approximately what fraction of the world's land area did the British Empire control?",
+        "options": ["One tenth", "One quarter", "One half", "Three quarters"],
+        "answer": 1,
+        "explanation": "At its height around 1920, the British Empire covered about 25% of the Earth's land area and governed roughly 400 million people."
+      },
+      {
+        "question": "What event triggered direct British Crown rule over India (replacing East India Company control)?",
+        "options": ["Indian independence movement", "The Indian Rebellion of 1857", "World War I", "The partition of Bengal"],
+        "answer": 1,
+        "explanation": "The 1857 Rebellion (also called the Indian Mutiny or First War of Independence) exposed the chaos of Company rule, leading the Crown to assume direct control."
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "topic": "The Causes of World War I",
+    "concept": "WWI (1914-1918) was caused by a combination of factors: **Militarism**, **Alliances**, **Imperialism**, and **Nationalism** (MAIN). The assassination of Archduke Franz Ferdinand in Sarajevo (June 1914) triggered a chain of alliance activations. Historians debate whether the war was inevitable or a catastrophic accident.",
+    "examples": [
+      "Germany's alliance with Austria-Hungary and Austria's with Serbia's enemy drew the great powers in. Russia mobilised to support Serbia, Germany declared war on Russia, then France, then invaded Belgium — bringing Britain in.",
+      "The Anglo-German naval arms race (building dreadnought battleships) heightened tensions. By 1914, Britain had 29 dreadnoughts to Germany's 17, but the rivalry poisoned relations.",
+      "The Schlieffen Plan — Germany's strategy to knock out France quickly before turning east against Russia — required invading neutral Belgium, which brought Britain into the war."
+    ],
+    "quiz": [
+      {
+        "question": "What event directly triggered the outbreak of World War I?",
+        "options": ["Germany invading Poland", "The assassination of Archduke Franz Ferdinand", "The sinking of the Lusitania", "The Russian Revolution"],
+        "answer": 1,
+        "explanation": "Gavrilo Princip's assassination of Franz Ferdinand in Sarajevo on 28 June 1914 set off a chain of ultimatums and alliance activations leading to war."
+      },
+      {
+        "question": "Why did Britain enter WWI?",
+        "options": ["France attacked Britain", "Germany invaded neutral Belgium, violating the 1839 Treaty of London", "Russia asked for help", "The US pressured Britain"],
+        "answer": 1,
+        "explanation": "Britain was a guarantor of Belgian neutrality under the 1839 Treaty. Germany's invasion of Belgium as part of the Schlieffen Plan triggered Britain's entry."
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "topic": "The Western Front and Trench Warfare",
+    "concept": "The **Western Front** stretched 700km from the English Channel to Switzerland. After initial mobile warfare, the front stagnated into **trench warfare** from late 1914 to 1918. Defensive technology (machine guns, barbed wire, artillery) outpaced offensive capability, creating murderous stalemate. Millions died for minimal territorial gains.",
+    "examples": [
+      "The Battle of the Somme (1916): Britain suffered 57,470 casualties on the first day alone — 19,240 killed. The entire offensive gained about 10km over five months at a cost of over 1 million total casualties.",
+      "Verdun (1916): Germany aimed to 'bleed France white' in a battle of attrition. It lasted 10 months with roughly 700,000 combined casualties. The French rallying cry was 'Ils ne passeront pas' (They shall not pass).",
+      "Life in the trenches involved mud, rats, disease ('trench foot'), constant shelling, and the psychological trauma of industrial warfare. Shell shock (PTSD) affected hundreds of thousands."
+    ],
+    "quiz": [
+      {
+        "question": "Why did the Western Front become a stalemate?",
+        "options": ["Both sides agreed to stop fighting", "Defensive technology (machine guns, artillery, barbed wire) made attacking suicidal", "There weren't enough soldiers", "The weather prevented movement"],
+        "answer": 1,
+        "explanation": "Machine guns, artillery, and barbed wire gave enormous advantages to defenders. Attacking infantry crossing no-man's-land faced devastating firepower."
+      },
+      {
+        "question": "How many British casualties occurred on the first day of the Battle of the Somme?",
+        "options": ["About 5,000", "About 20,000", "About 57,000", "About 100,000"],
+        "answer": 2,
+        "explanation": "1 July 1916 saw 57,470 British casualties including 19,240 killed — the bloodiest single day in British military history."
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "topic": "The Treaty of Versailles (1919)",
+    "concept": "The **Treaty of Versailles** ended WWI and imposed harsh terms on Germany: **war guilt** (Article 231), massive **reparations** (£6.6 billion/132 billion gold marks), territorial losses, military restrictions, and loss of colonies. It created the **League of Nations** but sowed the seeds of resentment that Hitler later exploited.",
+    "examples": [
+      "Germany lost 13% of its territory and 10% of its population: Alsace-Lorraine to France, the Polish Corridor to Poland (splitting East Prussia from Germany), and all overseas colonies.",
+      "The German military was limited to 100,000 soldiers, no air force, no submarines, and only 6 battleships. The Rhineland was demilitarised. These terms humiliated the proud German military.",
+      "John Maynard Keynes resigned from the British delegation and wrote 'The Economic Consequences of the Peace' (1919), warning that crushing reparations would destabilise Germany and Europe. He was prophetic."
+    ],
+    "quiz": [
+      {
+        "question": "What was Article 231 of the Treaty of Versailles?",
+        "options": ["The creation of the League of Nations", "The war guilt clause blaming Germany for the war", "The disarmament clause", "The reparations amount"],
+        "answer": 1,
+        "explanation": "Article 231 — the 'War Guilt Clause' — forced Germany to accept sole responsibility for causing the war, which Germans considered deeply unjust."
+      },
+      {
+        "question": "Why did the economist John Maynard Keynes oppose the Treaty?",
+        "options": ["He thought Germany deserved harsher terms", "He argued the reparations would devastate Germany's economy and destabilise Europe", "He wanted the US to join the League of Nations", "He supported German militarism"],
+        "answer": 1,
+        "explanation": "Keynes warned in 'The Economic Consequences of the Peace' that crushing reparations would impoverish Germany and create conditions for future conflict."
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "topic": "The Russian Revolution (1917)",
+    "concept": "Russia experienced two revolutions in 1917. The **February Revolution** overthrew Tsar Nicholas II after military defeats, food shortages, and autocratic rule. The **October Revolution** saw Lenin's **Bolsheviks** seize power, establishing the world's first communist state. This created a new ideological fault line in world politics lasting until 1991.",
+    "examples": [
+      "The Provisional Government's fatal mistake was continuing Russia's involvement in WWI. Lenin's simple slogan — 'Peace, Bread, Land' — resonated with war-weary soldiers and starving workers.",
+      "The storming of the Winter Palace in October 1917 was actually a relatively bloodless affair — far less dramatic than later Soviet propaganda depicted. Real power had already shifted to the Bolsheviks.",
+      "The subsequent Russian Civil War (1917-1922) killed an estimated 7-12 million people. The Bolsheviks (Reds) defeated the Whites (anti-Bolshevik forces) partly because the Whites were disunited and geographically scattered."
+    ],
+    "quiz": [
+      {
+        "question": "What was Lenin's most effective slogan in 1917?",
+        "options": ["Liberty, Equality, Fraternity", "Workers of the World Unite", "Peace, Bread, Land", "All Power to the Tsar"],
+        "answer": 2,
+        "explanation": "'Peace, Bread, Land' directly addressed the three main grievances: the ongoing war, food shortages, and peasant land hunger."
+      },
+      {
+        "question": "What distinguished the February and October Revolutions?",
+        "options": ["February was Bolshevik, October was Menshevik", "February overthrew the Tsar; October brought the Bolsheviks to power", "They happened in the same month", "February was violent; October was peaceful"],
+        "answer": 1,
+        "explanation": "February was a broad popular uprising that ended the monarchy. October was a targeted Bolshevik seizure of power from the Provisional Government."
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "topic": "The Rise of Fascism in Italy and Germany",
+    "concept": "**Fascism** emerged from the wreckage of WWI — a ultranationalist, authoritarian ideology rejecting liberalism, socialism, and democracy. **Mussolini** took power in Italy (1922) through the March on Rome. **Hitler** became Chancellor of Germany (1933) through democratic means before dismantling democracy. Both exploited economic crisis and national humiliation.",
+    "examples": [
+      "Hitler's rise exploited the Great Depression: German unemployment hit 30% by 1932. The Nazis won 37% of the vote in July 1932 — their electoral peak — and Hitler was appointed Chancellor in January 1933.",
+      "The Reichstag Fire (February 1933) gave Hitler the pretext to suspend civil liberties. The Enabling Act (March 1933) gave him dictatorial powers. Democracy was dismantled in weeks.",
+      "Mussolini's Italy provided the template: a one-party state, cult of personality, suppression of opposition, and corporate state economics. Hitler admired and initially copied Mussolini."
+    ],
+    "quiz": [
+      {
+        "question": "How did Hitler initially come to power?",
+        "options": ["Military coup", "He was appointed Chancellor through constitutional means after electoral success", "Popular revolution", "Foreign intervention"],
+        "answer": 1,
+        "explanation": "Hitler was appointed Chancellor by President Hindenburg in January 1933 after the Nazis became the largest party. He then used legal mechanisms to dismantle democracy."
+      },
+      {
+        "question": "What economic condition most helped the Nazis gain electoral support?",
+        "options": ["Economic boom", "The Great Depression and mass unemployment", "High inflation in the 1920s", "Agricultural prosperity"],
+        "answer": 1,
+        "explanation": "The Great Depression devastated Germany — 6 million unemployed by 1932. Economic desperation drove voters toward extremist parties promising radical solutions."
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "topic": "Appeasement and the Road to WWII",
+    "concept": "**Appeasement** — the policy of making concessions to aggressive powers to avoid war — is most associated with British PM **Neville Chamberlain** and the **Munich Agreement** (1938). Hitler systematically violated Versailles: remilitarising the Rhineland (1936), annexing Austria (1938), and demanding the Sudetenland. Appeasement failed when Germany invaded Poland in September 1939.",
+    "examples": [
+      "At Munich (September 1938), Chamberlain agreed to Germany annexing the Sudetenland (Czechoslovakia) without consulting the Czechs. He returned declaring 'peace for our time.' Six months later, Hitler took all of Czechoslovakia.",
+      "Churchill was a lone voice warning against appeasement throughout the 1930s: 'You were given the choice between war and dishonour. You chose dishonour and you will have war.'",
+      "The Nazi-Soviet Pact (August 1939) — a cynical deal between ideological enemies — removed Hitler's fear of a two-front war and sealed Poland's fate."
+    ],
+    "quiz": [
+      {
+        "question": "What did the Munich Agreement (1938) concede to Hitler?",
+        "options": ["Austria", "The Sudetenland (part of Czechoslovakia)", "Poland", "The Rhineland"],
+        "answer": 1,
+        "explanation": "The Munich Agreement gave Hitler the Sudetenland — the German-speaking border region of Czechoslovakia — in exchange for a promise of no further territorial demands."
+      },
+      {
+        "question": "Why is 'appeasement' now generally considered a failed policy?",
+        "options": ["It worked perfectly", "It emboldened Hitler, who interpreted concessions as weakness and kept demanding more", "It was too aggressive", "It prevented all conflict"],
+        "answer": 1,
+        "explanation": "Each concession convinced Hitler that Britain and France would not fight, encouraging further aggression. Appeasement failed to prevent war — it only delayed it."
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "topic": "The Battle of Britain (1940)",
+    "concept": "After France fell in June 1940, Britain stood alone against Nazi Germany. The **Battle of Britain** (July-October 1940) was the first major campaign fought entirely by air forces. The **RAF** defeated the **Luftwaffe's** attempt to gain air superiority, preventing a German invasion (**Operation Sea Lion**). It was a pivotal turning point.",
+    "examples": [
+      "Churchill's famous tribute: 'Never in the field of human conflict was so much owed by so many to so few' — the 'few' being the roughly 3,000 RAF fighter pilots.",
+      "The shift from attacking RAF airfields to bombing London (the Blitz) was a critical German error — it gave the RAF time to recover. The Blitz killed 43,000 civilians but failed to break British morale.",
+      "Radar — a British innovation — gave the RAF crucial early warning of incoming raids, allowing fighters to be deployed efficiently rather than maintaining constant patrols."
+    ],
+    "quiz": [
+      {
+        "question": "Why was the Battle of Britain a turning point in WWII?",
+        "options": ["It ended the war", "It was the first defeat of a German military campaign, preventing invasion of Britain", "Germany conquered Britain", "The US entered the war"],
+        "answer": 1,
+        "explanation": "The Luftwaffe's failure to achieve air superiority meant Germany could not safely invade Britain, preserving it as a base for the eventual liberation of Europe."
+      },
+      {
+        "question": "What technological advantage helped the RAF in the Battle of Britain?",
+        "options": ["Jet engines", "Radar early warning systems", "Nuclear weapons", "GPS navigation"],
+        "answer": 1,
+        "explanation": "Britain's Chain Home radar system detected incoming German aircraft, allowing RAF controllers to direct fighters to intercept efficiently."
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "topic": "The Holocaust",
+    "concept": "The **Holocaust** was the systematic, state-sponsored persecution and murder of six million Jews by Nazi Germany (1941-1945), along with millions of Roma, disabled people, homosexuals, political opponents, and others. It progressed from discrimination (Nuremberg Laws, 1935) to ghettos, mass shootings (**Einsatzgruppen**), and industrialised killing in **extermination camps**.",
+    "examples": [
+      "The Wannsee Conference (January 1942) coordinated the 'Final Solution' — the systematic deportation and murder of Europe's Jews. Senior Nazi officials discussed logistics as though planning a business operation.",
+      "Auschwitz-Birkenau was the largest death camp: approximately 1.1 million people were murdered there, about 90% of them Jewish. At peak operation, 6,000 people were gassed per day.",
+      "In Britain, the Kindertransport (1938-39) rescued nearly 10,000 Jewish children from Nazi-occupied territories. Most never saw their parents again."
+    ],
+    "quiz": [
+      {
+        "question": "What were the Nuremberg Laws (1935)?",
+        "options": ["Post-war trial procedures", "Laws stripping Jews of German citizenship and banning intermarriage", "Military conscription laws", "Economic regulations"],
+        "answer": 1,
+        "explanation": "The Nuremberg Laws institutionalised antisemitic discrimination, defining who was Jewish, stripping citizenship rights, and banning marriages between Jews and non-Jews."
+      },
+      {
+        "question": "The Wannsee Conference (1942) was significant because:",
+        "options": ["It ended the war", "It coordinated the bureaucratic implementation of the 'Final Solution' — the systematic murder of European Jews", "It was a peace negotiation", "It established the United Nations"],
+        "answer": 1,
+        "explanation": "Wannsee brought together senior officials to coordinate the logistics of deporting and murdering millions of Jews across occupied Europe."
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "topic": "D-Day and the Liberation of Europe (1944-45)",
+    "concept": "**D-Day** (6 June 1944) was the largest seaborne invasion in history. Allied forces landed on five beaches in Normandy, France, opening a second front against Nazi Germany. The subsequent campaign liberated France, Belgium, and the Netherlands before crossing the Rhine into Germany. Berlin fell to the Soviets in May 1945.",
+    "examples": [
+      "156,000 troops crossed the English Channel on D-Day, supported by 5,000 ships and 11,000 aircraft. Casualties were approximately 10,000, with 4,414 confirmed dead.",
+      "Omaha Beach was the bloodiest landing — American forces faced strong defences, suffering roughly 2,000 casualties. The opening scene of 'Saving Private Ryan' depicts this brutal reality.",
+      "The French Resistance played a crucial role: sabotaging railways, cutting communications, and providing intelligence. Their efforts significantly disrupted German reinforcements."
+    ],
+    "quiz": [
+      {
+        "question": "What was the codename for the overall Normandy invasion?",
+        "options": ["Operation Barbarossa", "Operation Overlord", "Operation Market Garden", "Operation Torch"],
+        "answer": 1,
+        "explanation": "Operation Overlord was the codename for the Battle of Normandy. The beach landings specifically were Operation Neptune."
+      },
+      {
+        "question": "Why was D-Day strategically crucial?",
+        "options": ["It ended the war immediately", "It opened a second front in Western Europe, forcing Germany to fight on two fronts", "It was the first Allied victory", "It knocked Italy out of the war"],
+        "answer": 1,
+        "explanation": "D-Day opened the Western Front, forcing Germany to divide forces between west and east (where the Soviets were advancing), accelerating Germany's defeat."
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "topic": "The Creation of the Welfare State (1945-1951)",
+    "concept": "The 1945 Labour government under **Clement Attlee** created the modern British **welfare state** based on the **Beveridge Report** (1942). It aimed to slay the 'Five Giants': Want, Disease, Ignorance, Squalor, and Idleness. Key achievements: the **NHS** (1948), national insurance, council housing, and nationalisation of key industries.",
+    "examples": [
+      "The NHS, launched on 5 July 1948, provided healthcare free at the point of use — revolutionary for its time. In its first year, 187 million prescriptions were dispensed and 8.5 million dental patients treated.",
+      "The 1944 Education Act (Butler Act) made secondary education free and compulsory to age 15, creating grammar schools, secondary moderns, and technical schools via the 11-plus exam.",
+      "Between 1945 and 1951, over 1 million council houses were built, addressing the severe housing shortage caused by wartime bombing and decades of underinvestment."
+    ],
+    "quiz": [
+      {
+        "question": "Who wrote the report that provided the blueprint for the welfare state?",
+        "options": ["Clement Attlee", "William Beveridge", "Winston Churchill", "Aneurin Bevan"],
+        "answer": 1,
+        "explanation": "William Beveridge's 1942 report 'Social Insurance and Allied Services' identified the Five Giants and proposed a comprehensive welfare system."
+      },
+      {
+        "question": "Who was the Health Minister who created the NHS?",
+        "options": ["Clement Attlee", "Ernest Bevin", "Aneurin Bevan", "William Beveridge"],
+        "answer": 2,
+        "explanation": "Aneurin (Nye) Bevan, a Welsh Labour politician, oversaw the creation of the NHS in 1948, famously battling the medical establishment to do so."
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "topic": "The Cold War Begins (1945-1955)",
+    "concept": "After WWII, the wartime alliance between the West and the Soviet Union collapsed. The world divided into two blocs: the US-led **NATO** (1949) and the Soviet-led **Warsaw Pact** (1955). The **Iron Curtain** divided Europe. Key events: the Berlin Blockade (1948-49), formation of East and West Germany, and the Korean War (1950-53).",
+    "examples": [
+      "Churchill's 1946 'Iron Curtain' speech in Fulton, Missouri: 'From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the continent.'",
+      "The Berlin Blockade (1948-49): Stalin blocked all road and rail access to West Berlin. The Western Allies responded with the Berlin Airlift, flying in 2.3 million tonnes of supplies over 11 months.",
+      "Britain tested its first atomic bomb in 1952 (Operation Hurricane), becoming the third nuclear power — driven by the desire to maintain great power status and not be dependent on the US."
+    ],
+    "quiz": [
+      {
+        "question": "What was the Iron Curtain?",
+        "options": ["A physical wall across Europe", "The political and ideological divide between Western democracies and Soviet-controlled Eastern Europe", "A trade agreement", "A military defence line"],
+        "answer": 1,
+        "explanation": "The Iron Curtain was Churchill's metaphor for the division of Europe into Western democratic and Eastern communist blocs — a political, ideological, and eventually physical barrier."
+      },
+      {
+        "question": "How did the West respond to the Berlin Blockade?",
+        "options": ["Military attack on Soviet forces", "The Berlin Airlift — flying supplies into West Berlin", "Abandoning West Berlin", "Nuclear threats"],
+        "answer": 1,
+        "explanation": "Rather than risk war or abandon Berlin, the Western Allies mounted a massive airlift, flying in food, fuel, and supplies for 11 months until Stalin lifted the blockade."
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "topic": "Decolonisation: The End of the British Empire",
+    "concept": "After WWII, the British Empire rapidly decolonised. **India** gained independence in 1947 (partitioned into India and Pakistan). African colonies followed in the 1950s-60s, often after independence movements. PM Harold Macmillan's 1960 'Wind of Change' speech acknowledged African nationalism. By the 1970s, most colonies were independent.",
+    "examples": [
+      "Indian independence (1947) was accompanied by Partition — the division into Hindu-majority India and Muslim-majority Pakistan. It triggered one of history's largest mass migrations (10-20 million people) and horrific communal violence (1-2 million deaths).",
+      "The Suez Crisis (1956) proved Britain was no longer a superpower. When Britain, France, and Israel invaded Egypt after Nasser nationalised the Suez Canal, US pressure forced a humiliating withdrawal.",
+      "Kenya's path to independence (1963) included the Mau Mau uprising (1952-60), during which British forces detained over 150,000 Kikuyu in camps. In 2013, the UK government formally apologised and paid compensation."
+    ],
+    "quiz": [
+      {
+        "question": "What event in 1956 demonstrated that Britain was no longer a great power?",
+        "options": ["Indian independence", "The Suez Crisis", "The Korean War", "The Berlin Wall"],
+        "answer": 1,
+        "explanation": "The Suez Crisis revealed Britain's inability to act independently on the world stage. US economic and diplomatic pressure forced Britain into a humiliating withdrawal."
+      },
+      {
+        "question": "What was the human cost of the Partition of India in 1947?",
+        "options": ["Minimal — it was peaceful", "10-20 million displaced and 1-2 million killed in communal violence", "Only political changes, no violence", "A few thousand affected"],
+        "answer": 1,
+        "explanation": "Partition triggered one of history's greatest human catastrophes: massive population transfers, widespread communal violence, and an estimated 1-2 million deaths."
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "topic": "The European Project: From EEC to EU",
+    "concept": "European integration began with the **European Coal and Steel Community** (1951) — making war between France and Germany 'materially impossible'. The **Treaty of Rome** (1957) created the **EEC** (European Economic Community). It evolved into the **EU** with the **Maastricht Treaty** (1992), introducing the euro and common foreign policy. The UK joined in 1973.",
+    "examples": [
+      "France's Robert Schuman and Jean Monnet proposed pooling French and German coal and steel production in 1950 — the industries essential for making war. This radical idea became the foundation of European integration.",
+      "De Gaulle vetoed Britain's EEC application twice (1963, 1967), saying Britain was too Atlanticist. The UK finally joined in 1973 under Edward Heath, then confirmed membership in a 1975 referendum (67% yes).",
+      "The euro was introduced in 1999 (physical notes in 2002). 20 EU countries now use it. The UK, Sweden, and Denmark opted out — the UK kept the pound, which proved significant during the 2008 crisis."
+    ],
+    "quiz": [
+      {
+        "question": "What was the original purpose of European integration?",
+        "options": ["Create a European superstate", "Make war between France and Germany materially impossible through economic integration", "Challenge the United States", "Colonise Africa collectively"],
+        "answer": 1,
+        "explanation": "The ECSC's founding logic was that integrating coal and steel production — the raw materials of war — would make conflict between France and Germany impossible."
+      },
+      {
+        "question": "When did the UK join the European Economic Community?",
+        "options": ["1957", "1973", "1992", "2004"],
+        "answer": 1,
+        "explanation": "The UK joined the EEC in 1973 under PM Edward Heath, after two earlier applications were vetoed by French President de Gaulle."
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "topic": "The Troubles in Northern Ireland (1968-1998)",
+    "concept": "**The Troubles** was a 30-year ethno-nationalist conflict in Northern Ireland between **unionists/loyalists** (mostly Protestant, wanting to remain in the UK) and **nationalists/republicans** (mostly Catholic, seeking a united Ireland). Over 3,500 people were killed. The **Good Friday Agreement** (1998) largely ended the violence.",
+    "examples": [
+      "Bloody Sunday (30 January 1972): British paratroopers shot 26 unarmed civilians during a civil rights march in Derry, killing 14. The Saville Inquiry (2010) found the killings 'unjustified and unjustifiable.'",
+      "The IRA bombing campaign extended to mainland Britain: the Brighton hotel bombing (1984) nearly killed PM Thatcher; the Manchester Arndale bombing (1996) injured 212 people; the Canary Wharf bombing (1996) ended a ceasefire.",
+      "The Good Friday Agreement (1998) established power-sharing government in Northern Ireland, with both communities represented. It was approved by 71% in a referendum and won the Nobel Peace Prize for its architects."
+    ],
+    "quiz": [
+      {
+        "question": "What was the fundamental divide in the Northern Ireland conflict?",
+        "options": ["Left vs right politics", "Unionists (remain in UK) vs nationalists (united Ireland), broadly along Protestant/Catholic lines", "Rich vs poor", "Urban vs rural"],
+        "answer": 1,
+        "explanation": "The conflict was between unionists/loyalists (mostly Protestant) who wanted to remain part of the UK and nationalists/republicans (mostly Catholic) who wanted a united Ireland."
+      },
+      {
+        "question": "What did the Good Friday Agreement (1998) establish?",
+        "options": ["Northern Ireland's independence", "Power-sharing government with both communities represented", "Union with the Republic of Ireland", "Direct rule from London permanently"],
+        "answer": 1,
+        "explanation": "The Agreement created a power-sharing executive requiring cooperation between unionist and nationalist parties, plus cross-border institutions with the Republic of Ireland."
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "topic": "The Fall of the Berlin Wall and the End of the Cold War (1989-1991)",
+    "concept": "In 1989, communist regimes across Eastern Europe collapsed in rapid succession. The **Berlin Wall** fell on 9 November 1989, symbolising the end of the Cold War. Germany reunified in October 1990. The **Soviet Union** dissolved in December 1991. These events reshaped Europe and the world, ending the bipolar international order.",
+    "examples": [
+      "The Berlin Wall fell partly by accident — a confused East German spokesman announced new travel regulations, and thousands rushed to the border. Guards, overwhelmed and without orders to shoot, opened the gates.",
+      "Poland led the way: the Solidarity trade union movement, led by Lech Walesa, won semi-free elections in June 1989. Hungary opened its border with Austria in September 1989, allowing East Germans to flee west.",
+      "German reunification (3 October 1990) was faster than anyone expected. The economic cost was enormous — over €2 trillion in transfers from west to east over 30 years — and east-west disparities persist."
+    ],
+    "quiz": [
+      {
+        "question": "What event on 9 November 1989 symbolised the end of the Cold War?",
+        "options": ["The dissolution of the Soviet Union", "The fall of the Berlin Wall", "The signing of a peace treaty", "NATO's dissolution"],
+        "answer": 1,
+        "explanation": "The fall of the Berlin Wall on 9 November 1989 was the most powerful symbol of the Cold War's end, leading to German reunification and the collapse of communist regimes."
+      },
+      {
+        "question": "Which country's democratic movement first cracked the Iron Curtain?",
+        "options": ["East Germany", "Romania", "Poland (Solidarity movement)", "Czechoslovakia"],
+        "answer": 2,
+        "explanation": "Poland's Solidarity movement, which won semi-free elections in June 1989, was the first crack. Its success inspired movements across Eastern Europe."
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "topic": "The Yugoslav Wars (1991-2001)",
+    "concept": "The **breakup of Yugoslavia** led to the bloodiest European conflict since WWII. As Yugoslavia disintegrated along ethnic lines, wars erupted in Slovenia, Croatia, Bosnia, and Kosovo. **Ethnic cleansing**, concentration camps, and the **Srebrenica massacre** (1995) shocked the world. NATO intervened in Bosnia (1995) and Kosovo (1999).",
+    "examples": [
+      "The Srebrenica massacre (July 1995): Bosnian Serb forces killed over 8,000 Bosniak Muslim men and boys in a UN 'safe area' — the worst mass killing in Europe since WWII. Dutch UN peacekeepers failed to prevent it.",
+      "The siege of Sarajevo (1992-96) lasted 1,425 days — longer than the siege of Stalingrad. Serb forces shelled the city from surrounding hills, killing over 11,000 people including 1,500 children.",
+      "NATO's bombing of Serbia in 1999 (over Kosovo) was controversial — conducted without UN Security Council authorisation. It established the precedent of 'humanitarian intervention' without UN approval."
+    ],
+    "quiz": [
+      {
+        "question": "What was the Srebrenica massacre?",
+        "options": ["A battle between equal forces", "The murder of over 8,000 Bosniak Muslim men and boys by Bosnian Serb forces in a UN safe area", "A NATO bombing raid", "A political assassination"],
+        "answer": 1,
+        "explanation": "In July 1995, Bosnian Serb forces overran the UN 'safe area' of Srebrenica and systematically murdered over 8,000 men and boys — Europe's worst atrocity since WWII."
+      },
+      {
+        "question": "Why was NATO's intervention in Kosovo (1999) controversial?",
+        "options": ["It was too late", "It was conducted without UN Security Council authorisation", "NATO sided with Serbia", "It used nuclear weapons"],
+        "answer": 1,
+        "explanation": "Russia (Serbia's ally) would have vetoed UN authorisation, so NATO acted unilaterally. This raised debates about sovereignty, international law, and humanitarian intervention."
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "topic": "Thatcherism and the Transformation of Britain (1979-1990)",
+    "concept": "**Margaret Thatcher** (PM 1979-1990) transformed British politics and economics through free-market reforms: **privatisation** of state industries, trade union reform, deregulation of financial markets ('Big Bang' 1986), tax cuts, and reduced state intervention. She was deeply divisive — revered as a saviour of the economy or reviled for destroying communities.",
+    "examples": [
+      "The Miners' Strike (1984-85) was the defining domestic battle: Thatcher vs the National Union of Mineworkers led by Arthur Scargill. After a year-long strike, the miners lost. Entire communities dependent on mining were devastated.",
+      "Privatisation transformed Britain: British Telecom, British Gas, British Airways, British Steel, and water and electricity utilities were all sold off. 'Tell Sid' (British Gas share offer) turned millions into first-time shareholders.",
+      "The 'Big Bang' (1986) deregulated London's financial markets, transforming the City into a global financial centre. It attracted massive foreign investment but also sowed seeds for the 2008 financial crisis."
+    ],
+    "quiz": [
+      {
+        "question": "What was the 'Big Bang' of 1986?",
+        "options": ["A nuclear test", "Deregulation of London's financial markets", "A terrorist attack", "The privatisation of all state industries"],
+        "answer": 1,
+        "explanation": "The 'Big Bang' refers to the sudden deregulation of London financial markets on 27 October 1986, which transformed the City into a major global financial centre."
+      },
+      {
+        "question": "What was the significance of the Miners' Strike (1984-85)?",
+        "options": ["The miners won major concessions", "Thatcher's victory broke trade union power and symbolised the shift from industrial to service economy", "It was a minor dispute", "It led to the nationalisation of mining"],
+        "answer": 1,
+        "explanation": "The miners' defeat represented the triumph of Thatcher's market-based agenda over trade union power and the old industrial economy."
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "topic": "The Expansion of the European Union (2004-2013)",
+    "concept": "The EU's biggest expansion came in 2004 when 10 countries joined (mostly former communist states): Poland, Hungary, Czech Republic, Slovakia, Slovenia, Estonia, Latvia, Lithuania, Cyprus, and Malta. Romania and Bulgaria joined in 2007, Croatia in 2013. This expanded the EU from 15 to 28 members, raising questions about migration, sovereignty, and integration speed.",
+    "examples": [
+      "When Poland joined in 2004, the UK was one of only three countries (with Ireland and Sweden) to allow immediate free movement of workers. An estimated 1 million Polish workers came to the UK over the next decade.",
+      "The EU's eastward expansion was partly geopolitical — anchoring former Soviet bloc countries in Western institutions and preventing Russian re-assertion. NATO expansion served the same purpose.",
+      "Romania and Bulgaria's 2007 accession was controversial due to concerns about corruption and judicial independence. The EU imposed special monitoring mechanisms that remained in place for years."
+    ],
+    "quiz": [
+      {
+        "question": "How many countries joined the EU in the 2004 'Big Bang' enlargement?",
+        "options": ["5", "10", "15", "20"],
+        "answer": 1,
+        "explanation": "Ten countries joined in 2004, the largest single expansion in EU history, mostly former communist states from Central and Eastern Europe."
+      },
+      {
+        "question": "Why did the UK experience particularly high immigration from Poland after 2004?",
+        "options": ["Poland was closest geographically", "The UK was one of only three countries to allow immediate free movement of Polish workers", "Polish workers were required to go to the UK", "The UK recruited them directly"],
+        "answer": 1,
+        "explanation": "Most existing EU members imposed transitional restrictions on workers from new member states. The UK, Ireland, and Sweden did not, making them primary destinations."
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "topic": "The 2008 Financial Crisis in Europe",
+    "concept": "The 2008 **global financial crisis** hit Europe hard. Bank failures, bailouts, and recession spread from the US. The **Eurozone crisis** followed (2010-2015) as Greece, Ireland, Portugal, Spain, and Italy faced sovereign debt crises. The EU and IMF imposed **austerity** programmes in exchange for bailouts, causing severe social hardship and political upheaval.",
+    "examples": [
+      "The UK nationalised Northern Rock (2007), Royal Bank of Scotland, and Lloyds/HBOS (2008). The total UK bank bailout cost approximately £137 billion — dwarfing any previous government intervention.",
+      "Greece's economy contracted by 25% between 2008 and 2013 — comparable to the US Great Depression. Youth unemployment reached 60%. The EU/IMF demanded severe austerity in exchange for bailout loans.",
+      "The crisis fuelled populist movements across Europe: Syriza in Greece, Podemos in Spain, the Five Star Movement in Italy — all challenging established parties and EU-imposed austerity."
+    ],
+    "quiz": [
+      {
+        "question": "Which British bank was the first to be nationalised during the 2008 crisis?",
+        "options": ["Barclays", "HSBC", "Northern Rock", "Lloyds"],
+        "answer": 2,
+        "explanation": "Northern Rock was nationalised in February 2008 after a bank run in September 2007 — the first run on a British bank in 150 years."
+      },
+      {
+        "question": "What was the fundamental problem in the Eurozone crisis?",
+        "options": ["The euro was too strong", "Countries sharing a currency but having separate fiscal policies — so weaker economies couldn't devalue their currency or set their own interest rates", "Too much trade within Europe", "All European banks failed"],
+        "answer": 1,
+        "explanation": "Eurozone members lost the ability to devalue their currency or set interest rates independently. Countries like Greece couldn't use these traditional adjustment mechanisms."
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "topic": "Brexit: The Referendum and Its Aftermath (2016-2020)",
+    "concept": "On 23 June 2016, the UK voted 51.9% to 48.1% to leave the EU — **Brexit**. The campaign was polarising, focusing on immigration, sovereignty ('Take Back Control'), and economic concerns. After years of political crisis (three PMs, two elections, parliamentary deadlock), the UK formally left on 31 January 2020.",
+    "examples": [
+      "The Leave campaign's claim that the UK sent '£350 million a week' to the EU (emblazoned on a bus) was misleading — it ignored the rebate and EU funding received. It became one of the most contested claims in British political history.",
+      "The Brexit vote divided the UK geographically (England/Wales voted Leave, Scotland/Northern Ireland voted Remain) and demographically (older voters tended to vote Leave, younger voters Remain).",
+      "Three prime ministers — Cameron, May, and Johnson — were consumed by Brexit. May's deal was defeated three times in Parliament. Johnson's 'Get Brexit Done' slogan won a large majority in December 2019."
+    ],
+    "quiz": [
+      {
+        "question": "What was the margin of the Brexit referendum result?",
+        "options": ["90% to 10% for Leave", "51.9% to 48.1% for Leave", "50% to 50%", "55% to 45% for Remain"],
+        "answer": 1,
+        "explanation": "Leave won with 51.9% to 48.1% — a margin of about 1.3 million votes out of 33.5 million cast."
+      },
+      {
+        "question": "Which parts of the UK voted to Remain in the EU?",
+        "options": ["England and Wales", "Scotland and Northern Ireland", "London only", "No region voted Remain"],
+        "answer": 1,
+        "explanation": "Scotland (62% Remain) and Northern Ireland (56% Remain) voted to stay, while England and Wales voted to leave — highlighting the UK's internal divisions."
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "topic": "The Ukraine Crisis: From Crimea to Full Invasion (2014-Present)",
+    "concept": "Russia's annexation of **Crimea** in 2014 and support for separatists in eastern Ukraine was followed by a full-scale invasion on 24 February 2022. The invasion — the largest military attack in Europe since WWII — was met with fierce Ukrainian resistance, Western sanctions, and massive military aid. It has reshaped European security and NATO.",
+    "examples": [
+      "Russia expected to capture Kyiv in days. Instead, Ukrainian forces defeated the northern offensive, forcing Russia to withdraw from around the capital by April 2022 — one of the war's most significant early developments.",
+      "Western nations imposed unprecedented sanctions on Russia and provided billions in military aid to Ukraine. Germany reversed decades of foreign policy, dramatically increasing military spending.",
+      "The war caused Europe's largest refugee crisis since WWII: over 6 million Ukrainians fled the country, with Poland, Germany, and the Czech Republic hosting the most."
+    ],
+    "quiz": [
+      {
+        "question": "When did Russia annex Crimea?",
+        "options": ["2008", "2014", "2020", "2022"],
+        "answer": 1,
+        "explanation": "Russia annexed Crimea in March 2014 following Ukraine's Maidan revolution, using 'little green men' (unmarked Russian soldiers) and a disputed referendum."
+      },
+      {
+        "question": "How did Russia's initial strategy in February 2022 fail?",
+        "options": ["Russia never intended to take Kyiv", "Russia expected a quick capture of Kyiv but was defeated by fierce Ukrainian resistance", "NATO troops defended Kyiv", "The war didn't start until later"],
+        "answer": 1,
+        "explanation": "Russia's rapid advance on Kyiv was halted and reversed by Ukrainian resistance. The failed 60km military convoy north of Kyiv symbolised Russia's logistical and strategic failures."
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "topic": "The Rise of Populism in Europe (2010s-Present)",
+    "concept": "**Populism** — politics framed as 'the people' vs 'the elite' — has surged across Europe. Fuelled by the financial crisis, migration, cultural change, and distrust of institutions. Examples span left (Syriza, Podemos) and right (National Rally in France, AfD in Germany, Fidesz in Hungary). It has challenged the post-WWII liberal democratic consensus.",
+    "examples": [
+      "Hungary's Viktor Orbán has built what he calls an 'illiberal democracy' since 2010 — restricting press freedom, judicial independence, and academic freedom while winning repeated elections.",
+      "Marine Le Pen's National Rally reached the French presidential run-off twice (2017, 2022), winning 41% and 42% respectively — showing the mainstreaming of far-right populism in Western Europe.",
+      "Italy's Five Star Movement (founded by a comedian) won the most seats in the 2018 election on an anti-establishment platform, before Giorgia Meloni's Brothers of Italy (post-fascist roots) won in 2022."
+    ],
+    "quiz": [
+      {
+        "question": "What common factors have fuelled populism across Europe?",
+        "options": ["Economic prosperity and satisfaction with government", "Financial crisis aftermath, migration concerns, inequality, and distrust of established institutions", "Military conflicts within the EU", "Excessive democracy"],
+        "answer": 1,
+        "explanation": "Populism feeds on economic grievance (post-2008 austerity), cultural anxiety (migration, identity), and institutional distrust — a common pattern across different European countries."
+      },
+      {
+        "question": "What does Viktor Orbán mean by 'illiberal democracy'?",
+        "options": ["A country without elections", "Democracy with elections but weakened checks on power — restricted press, judiciary, and civil society", "Liberal democratic values", "Direct democracy"],
+        "answer": 1,
+        "explanation": "Orbán maintains elections but systematically weakens independent institutions (courts, media, NGOs) that constrain government power — democracy without liberalism."
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "topic": "Scotland and the Union: Devolution to Independence Debate",
+    "concept": "**Devolution** gave Scotland its own Parliament (1999) with powers over health, education, and law. The **Scottish independence referendum** (2014) resulted in 55% voting No. **Brexit** reignited the debate — Scotland voted 62% to remain in the EU. The SNP dominated Scottish politics until recent years, keeping independence on the agenda.",
+    "examples": [
+      "The 2014 referendum was closer than expected — polls briefly showed Yes ahead, causing panic in Westminster. Last-minute promises of more devolved powers (the 'Vow') may have swung undecided voters.",
+      "Brexit fundamentally changed the independence argument: in 2014, Yes campaigners had to explain how Scotland would rejoin the EU; after 2016, No voters had to explain why Scotland should stay in a UK outside the EU.",
+      "The SNP won 56 of Scotland's 59 Westminster seats in 2015, virtually wiping out Labour in Scotland. This political earthquake reflected a fundamental shift in Scottish political identity."
+    ],
+    "quiz": [
+      {
+        "question": "What was the result of the 2014 Scottish independence referendum?",
+        "options": ["Yes won narrowly", "No won with 55% to 45%", "It was 50-50", "No won with over 70%"],
+        "answer": 1,
+        "explanation": "No won with 55.3% to 44.7%. While decisive, the Yes campaign's strength (from around 30% in polls to 45%) demonstrated significant desire for independence."
+      },
+      {
+        "question": "How did Brexit affect the Scottish independence debate?",
+        "options": ["It ended the debate", "It strengthened the case for independence as Scotland voted 62% Remain but was taken out of the EU by England's Leave vote", "Scotland voted for Brexit", "It had no impact"],
+        "answer": 1,
+        "explanation": "Scotland being taken out of the EU against its will created a new democratic argument for independence and shifted some 2014 No voters toward Yes."
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "topic": "The COVID-19 Pandemic in Europe (2020-2022)",
+    "concept": "**COVID-19** hit Europe in early 2020, causing unprecedented peacetime disruption. Countries imposed **lockdowns**, closed borders, and suspended normal life. The UK experienced one of Europe's highest death tolls (~230,000 excess deaths). The EU's joint vaccine procurement and recovery fund marked new levels of integration. The pandemic exposed healthcare weaknesses and social inequalities.",
+    "examples": [
+      "Italy was the first European country severely hit (February 2020). Images of military trucks carrying coffins from Bergamo shocked the world and prompted other countries to impose lockdowns.",
+      "The UK's initial 'herd immunity' approach was abandoned within days. Three national lockdowns followed. The 'Eat Out to Help Out' scheme was later linked to a spike in infections.",
+      "The EU's €750 billion recovery fund (NextGenerationEU) was unprecedented — for the first time, the EU borrowed collectively, with richer countries effectively subsidising poorer ones. This broke a major taboo."
+    ],
+    "quiz": [
+      {
+        "question": "Which European country was the first to experience a major COVID-19 outbreak?",
+        "options": ["UK", "Spain", "Italy", "France"],
+        "answer": 2,
+        "explanation": "Northern Italy, particularly the Lombardy region, was the first major European outbreak in late February 2020, with Bergamo becoming the epicentre."
+      },
+      {
+        "question": "Why was the EU recovery fund (NextGenerationEU) historically significant?",
+        "options": ["It was small and symbolic", "It was the first time the EU borrowed collectively at scale, breaking the taboo of shared debt", "It replaced national budgets", "It only helped wealthy countries"],
+        "answer": 1,
+        "explanation": "The €750 billion fund involved collective EU borrowing for the first time — a major step toward fiscal integration that had been resisted for decades."
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "topic": "Europe's Future: Energy, Security, and Identity",
+    "concept": "Europe faces interconnected challenges: the **energy transition** away from Russian gas and fossil fuels, building credible **defence** capacity (especially if US commitment to NATO wavers), managing **migration**, addressing **democratic backsliding**, and defining European identity in a multipolar world. The Ukraine war has accelerated many of these debates.",
+    "examples": [
+      "Germany closed its last nuclear power plants in 2023, just as the energy crisis demanded more non-Russian energy sources — highlighting the tension between climate goals and energy security.",
+      "European defence spending has surged since Russia's invasion of Ukraine. NATO's 2% GDP target, long ignored, is now treated as a floor rather than a ceiling by many members.",
+      "The EU's migration debates intensified after the 2015 refugee crisis (over 1 million arrivals). The New Pact on Migration and Asylum (2024) attempted a common approach but remains contentious."
+    ],
+    "quiz": [
+      {
+        "question": "What key challenge has Russia's invasion of Ukraine posed for European energy policy?",
+        "options": ["Europe has too much energy", "Europe must rapidly find alternatives to Russian gas while pursuing the green transition", "Europe doesn't use gas", "Russia continues to supply gas normally"],
+        "answer": 1,
+        "explanation": "Europe relied on Russia for ~40% of its gas. The war forced a rapid, costly pivot to alternative suppliers (LNG, renewables) while simultaneously pursuing climate goals."
+      },
+      {
+        "question": "What is NATO's defence spending guideline that has gained renewed importance?",
+        "options": ["1% of GDP", "2% of GDP", "5% of GDP", "10% of GDP"],
+        "answer": 1,
+        "explanation": "NATO members agreed to spend at least 2% of GDP on defence. Before the Ukraine war, most European members fell short. It's now increasingly seen as a minimum."
+      }
+    ]
+  }
+]

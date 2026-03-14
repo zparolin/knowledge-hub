@@ -1,0 +1,722 @@
+[
+  {
+    "day": 1,
+    "topic": "Supply and Demand",
+    "concept": "Supply and demand is the most fundamental concept in economics. **Demand** is the quantity of a good that consumers are willing and able to buy at various prices. **Supply** is the quantity that producers are willing to sell. The **equilibrium price** is where supply meets demand.",
+    "examples": [
+      "When a new iPhone launches, demand is high and supply is limited, so prices stay high. As production ramps up and demand stabilises, prices fall.",
+      "During a drought, the supply of wheat drops. With demand unchanged, bread prices rise at the supermarket.",
+      "Ride-sharing apps use 'surge pricing' — when demand for rides spikes (e.g. New Year's Eve), prices increase to attract more drivers (increase supply)."
+    ],
+    "quiz": [
+      {
+        "question": "If a sudden frost destroys 40% of the orange crop, what happens to the price of orange juice?",
+        "options": ["Price falls", "Price rises", "Price stays the same", "Demand disappears"],
+        "answer": 1,
+        "explanation": "The frost reduces supply while demand remains roughly the same, pushing the equilibrium price upward."
+      },
+      {
+        "question": "What is the 'equilibrium price'?",
+        "options": ["The lowest possible price", "The government-set price", "Where supply equals demand", "The highest price consumers will pay"],
+        "answer": 2,
+        "explanation": "The equilibrium price is the point where the quantity supplied equals the quantity demanded."
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "topic": "Opportunity Cost",
+    "concept": "**Opportunity cost** is the value of the next best alternative you give up when making a choice. Every decision has a cost — not just in money, but in what you could have done instead. It's one of the most important ideas for rational decision-making.",
+    "examples": [
+      "If you spend £50,000 on an MBA, the opportunity cost includes the salary you would have earned during those two years, not just the tuition.",
+      "A government that spends £10 billion on a new motorway cannot spend that same £10 billion on hospitals. The opportunity cost of the motorway is the healthcare improvements forgone.",
+      "If you spend Saturday studying economics, the opportunity cost might be the football match you missed or the social time with friends."
+    ],
+    "quiz": [
+      {
+        "question": "You have a free ticket to a concert but could also work a shift earning £100. If you go to the concert, what is your opportunity cost?",
+        "options": ["£0 — the ticket was free", "£100 — the wages you gave up", "The price of the ticket", "There is no opportunity cost"],
+        "answer": 1,
+        "explanation": "The opportunity cost is the £100 in wages — the best alternative you gave up. The ticket being free is irrelevant."
+      },
+      {
+        "question": "Opportunity cost applies to which of the following?",
+        "options": ["Only monetary decisions", "Only business decisions", "Every decision involving scarce resources", "Only government spending"],
+        "answer": 2,
+        "explanation": "Opportunity cost applies to all decisions where resources (time, money, effort) are scarce — which is virtually every decision."
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "topic": "GDP and Economic Growth",
+    "concept": "**Gross Domestic Product (GDP)** measures the total value of all goods and services produced in a country over a period (usually a year). **Real GDP** adjusts for inflation. Economic growth is the percentage increase in real GDP over time. It's the primary measure of an economy's health.",
+    "examples": [
+      "The UK's GDP in 2024 was approximately £2.3 trillion. A 1% growth rate means roughly £23 billion more economic output.",
+      "China's GDP grew at roughly 10% per year for three decades, lifting hundreds of millions out of poverty — the fastest sustained growth in human history.",
+      "During COVID-19, UK GDP fell by 9.7% in 2020 — the largest annual decline in over 300 years — then rebounded 7.4% in 2021."
+    ],
+    "quiz": [
+      {
+        "question": "Why do economists prefer 'real GDP' over 'nominal GDP'?",
+        "options": ["Real GDP is always higher", "Real GDP removes the effect of inflation", "Nominal GDP is fictional", "Real GDP includes imports"],
+        "answer": 1,
+        "explanation": "Real GDP adjusts for price changes (inflation), so it reflects actual changes in the quantity of goods and services produced."
+      },
+      {
+        "question": "If a country's GDP grows by 3% but its population grows by 4%, what happens to the average standard of living?",
+        "options": ["It improves", "It stays the same", "It declines", "Cannot be determined"],
+        "answer": 2,
+        "explanation": "GDP per capita (GDP divided by population) falls, meaning the average person's share of output decreases."
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "topic": "Inflation",
+    "concept": "**Inflation** is the sustained increase in the general price level over time, reducing the purchasing power of money. It's measured by indices like CPI (Consumer Price Index). Central banks typically target around 2% inflation. **Hyperinflation** is extremely rapid, out-of-control inflation.",
+    "examples": [
+      "UK inflation hit 11.1% in October 2022, driven by energy prices after Russia's invasion of Ukraine. A weekly shop that cost £80 effectively cost £89 a year later.",
+      "Zimbabwe experienced hyperinflation in 2008, with prices doubling every 24 hours. A loaf of bread cost billions of Zimbabwean dollars.",
+      "If inflation is 3% per year, £100 today will only buy £74 worth of goods in 10 years. This is why savings accounts need to beat inflation."
+    ],
+    "quiz": [
+      {
+        "question": "If inflation is 5% and your salary rises by 3%, what happens to your real purchasing power?",
+        "options": ["It increases by 3%", "It increases by 8%", "It decreases by about 2%", "It stays the same"],
+        "answer": 2,
+        "explanation": "Your real purchasing power falls because prices are rising faster than your income. You can buy roughly 2% less than before."
+      },
+      {
+        "question": "Which of these is NOT a common cause of inflation?",
+        "options": ["Excess money supply", "Rising production costs", "Falling consumer demand", "Supply chain disruptions"],
+        "answer": 2,
+        "explanation": "Falling consumer demand typically leads to deflation (falling prices), not inflation. The others all push prices up."
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "topic": "Interest Rates and Monetary Policy",
+    "concept": "**Monetary policy** is how central banks (like the Bank of England or Federal Reserve) manage the economy, primarily by setting **interest rates**. Higher rates make borrowing expensive (slowing spending and inflation). Lower rates make borrowing cheap (stimulating spending and growth).",
+    "examples": [
+      "The Bank of England raised rates from 0.1% to 5.25% between 2021–2023 to fight inflation. Monthly mortgage payments on a £250,000 loan rose by over £500.",
+      "After the 2008 financial crisis, rates were cut to near zero globally to encourage borrowing and spending, preventing a deeper depression.",
+      "When rates are low, businesses invest more — a restaurant might take a loan to open a second location because repayments are affordable."
+    ],
+    "quiz": [
+      {
+        "question": "A central bank raises interest rates. What is the most likely intended effect?",
+        "options": ["Increase inflation", "Reduce inflation", "Increase government debt", "Reduce unemployment"],
+        "answer": 1,
+        "explanation": "Higher rates reduce borrowing and spending, which cools demand and reduces inflationary pressure."
+      },
+      {
+        "question": "Who sets the base interest rate in the UK?",
+        "options": ["The Prime Minister", "The Bank of England", "Parliament", "The Treasury"],
+        "answer": 1,
+        "explanation": "The Bank of England's Monetary Policy Committee (MPC) sets the base rate independently of government."
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "topic": "Fiscal Policy",
+    "concept": "**Fiscal policy** refers to government decisions about **taxation** and **spending** to influence the economy. Expansionary fiscal policy (more spending or tax cuts) stimulates growth. Contractionary policy (spending cuts or tax rises) slows it. The **budget deficit** is when spending exceeds tax revenue.",
+    "examples": [
+      "During COVID-19, the UK government spent £70 billion on the furlough scheme — classic expansionary fiscal policy to prevent mass unemployment.",
+      "Austerity in the UK (2010–2019) involved cutting public spending to reduce the deficit. Critics argue it slowed recovery; supporters say it was necessary discipline.",
+      "The US 2017 Tax Cuts and Jobs Act cut corporate tax from 35% to 21%, aiming to boost business investment — a supply-side fiscal approach."
+    ],
+    "quiz": [
+      {
+        "question": "During a recession, a Keynesian economist would most likely recommend:",
+        "options": ["Raising taxes", "Cutting government spending", "Increasing government spending", "Doing nothing"],
+        "answer": 2,
+        "explanation": "Keynesians advocate increased government spending during recessions to boost demand and fill the gap left by reduced private spending."
+      },
+      {
+        "question": "What is a budget deficit?",
+        "options": ["When exports exceed imports", "When government spending exceeds tax revenue", "When inflation exceeds interest rates", "When GDP falls"],
+        "answer": 1,
+        "explanation": "A budget deficit occurs when the government spends more than it collects in taxes, requiring borrowing to cover the shortfall."
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "topic": "Comparative Advantage and Trade",
+    "concept": "**Comparative advantage** (David Ricardo, 1817) says countries benefit from trade by specialising in goods they can produce at the lowest opportunity cost — even if another country is better at producing everything. This is the foundation of international trade theory.",
+    "examples": [
+      "Portugal can produce both wine and cloth more efficiently than England. But if Portugal is *relatively* better at wine, both countries gain if Portugal specialises in wine and England in cloth, then they trade.",
+      "Bangladesh has a comparative advantage in garment manufacturing due to low labour costs. The UK has a comparative advantage in financial services due to expertise and infrastructure.",
+      "Saudi Arabia specialises in oil production (low extraction costs), then imports food — even though it could grow food in greenhouses at much higher cost."
+    ],
+    "quiz": [
+      {
+        "question": "Country A can produce 10 cars or 5 planes. Country B can produce 4 cars or 8 planes. Which country has the comparative advantage in planes?",
+        "options": ["Country A", "Country B", "Neither — they're equal", "Both"],
+        "answer": 1,
+        "explanation": "Country B gives up only 0.5 cars per plane (4/8), while Country A gives up 2 cars per plane (10/5). Country B produces planes at a lower opportunity cost."
+      },
+      {
+        "question": "Comparative advantage differs from absolute advantage because:",
+        "options": ["It only applies to large countries", "It considers opportunity cost, not total output", "It ignores trade", "It measures profit, not production"],
+        "answer": 1,
+        "explanation": "Absolute advantage is about who produces more; comparative advantage is about who produces at lower opportunity cost."
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "topic": "Market Failures and Externalities",
+    "concept": "A **market failure** occurs when free markets fail to allocate resources efficiently. **Externalities** are costs or benefits that affect third parties not involved in a transaction. **Negative externalities** (pollution) mean the market overproduces; **positive externalities** (education) mean it underproduces.",
+    "examples": [
+      "A factory pollutes a river — the cost of illness to downstream residents isn't reflected in the factory's prices. The market overproduces because the true social cost is higher.",
+      "Getting vaccinated protects not just you but others around you (herd immunity). Left to the market alone, fewer people would get vaccinated than is socially optimal.",
+      "The UK's congestion charge in London is a real-world attempt to correct the negative externality of traffic congestion by making drivers pay the social cost."
+    ],
+    "quiz": [
+      {
+        "question": "A factory produces goods but also emits pollution. Without regulation, the market will:",
+        "options": ["Produce the socially optimal amount", "Underproduce the good", "Overproduce the good", "Stop production entirely"],
+        "answer": 2,
+        "explanation": "Without accounting for pollution costs, the private cost is below the social cost, so the market produces more than is socially optimal."
+      },
+      {
+        "question": "Which is an example of a positive externality?",
+        "options": ["Traffic congestion", "Noise from construction", "A neighbour's beautiful garden raising your property value", "Secondhand smoke"],
+        "answer": 2,
+        "explanation": "The beautiful garden provides a benefit to neighbours who didn't pay for it — a positive externality."
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "topic": "Elasticity",
+    "concept": "**Price elasticity of demand** measures how responsive quantity demanded is to a price change. If demand is **elastic** (>1), a small price change causes a large demand change. If **inelastic** (<1), demand barely changes. Essentials tend to be inelastic; luxuries tend to be elastic.",
+    "examples": [
+      "Petrol is inelastic — even when prices spike, people still need to drive to work. A 20% price rise might only reduce demand by 5%.",
+      "Cinema tickets are elastic — if a chain raises prices 30%, many customers switch to streaming at home.",
+      "Insulin for diabetics is extremely inelastic — patients will pay almost any price because they need it to survive. This is why drug pricing is so controversial."
+    ],
+    "quiz": [
+      {
+        "question": "A 10% price increase leads to a 2% drop in quantity demanded. The price elasticity of demand is:",
+        "options": ["5.0 (elastic)", "0.2 (inelastic)", "2.0 (elastic)", "1.0 (unit elastic)"],
+        "answer": 1,
+        "explanation": "Elasticity = % change in quantity / % change in price = 2%/10% = 0.2. Since it's less than 1, demand is inelastic."
+      },
+      {
+        "question": "Which product is most likely to have inelastic demand?",
+        "options": ["Designer handbags", "Holiday flights", "Prescription medication", "Restaurant meals"],
+        "answer": 2,
+        "explanation": "Prescription medication is a necessity with few substitutes, making demand highly inelastic."
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "topic": "Monopolies and Competition",
+    "concept": "A **monopoly** exists when one firm dominates a market with no close substitutes. Monopolies can charge higher prices and produce less than competitive markets. **Perfect competition** is the opposite extreme — many firms, identical products, no market power. Most real markets fall somewhere in between.",
+    "examples": [
+      "Before deregulation, BT had a monopoly on UK telephone services. Prices were high and innovation slow. Competition from Virgin, Sky, and others transformed the market.",
+      "Google controls roughly 90% of the search market — regulators debate whether this constitutes a monopoly that harms competition.",
+      "Local water companies are natural monopolies — it would be wasteful to build duplicate pipe networks. That's why they're regulated to prevent price gouging."
+    ],
+    "quiz": [
+      {
+        "question": "Why do monopolies typically lead to higher prices than competitive markets?",
+        "options": ["Monopolies have higher costs", "There's no competitive pressure to lower prices", "Consumers prefer monopoly products", "Government mandates higher prices"],
+        "answer": 1,
+        "explanation": "Without competitors, a monopolist faces no pressure to lower prices or improve efficiency, allowing them to maximise profit at consumers' expense."
+      },
+      {
+        "question": "What is a 'natural monopoly'?",
+        "options": ["A monopoly that occurs in nature", "When one firm can supply the market more cheaply than multiple firms could", "A monopoly with no regulation", "A monopoly owned by the government"],
+        "answer": 1,
+        "explanation": "A natural monopoly arises when the infrastructure costs are so high that it's most efficient for one firm to serve the entire market (e.g. water pipes, railways)."
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "topic": "Unemployment",
+    "concept": "**Unemployment** measures the percentage of the labour force actively seeking but unable to find work. Key types: **frictional** (between jobs), **structural** (skills mismatch), **cyclical** (due to recessions), and **seasonal**. The **natural rate** of unemployment is the level consistent with stable inflation.",
+    "examples": [
+      "UK unemployment peaked at 8.5% in 2011 post-financial crisis (cyclical), then fell to 3.5% by 2022 — near historic lows.",
+      "Coal miners in former mining towns facing long-term joblessness is structural unemployment — their skills don't match available jobs without retraining.",
+      "A university graduate taking 3 months to find the right job is frictional unemployment — temporary and often voluntary."
+    ],
+    "quiz": [
+      {
+        "question": "A software developer leaves their job voluntarily and spends two months finding a better one. This is:",
+        "options": ["Cyclical unemployment", "Structural unemployment", "Frictional unemployment", "Seasonal unemployment"],
+        "answer": 2,
+        "explanation": "Frictional unemployment is short-term, voluntary unemployment that occurs as people move between jobs. It's a normal part of a healthy economy."
+      },
+      {
+        "question": "Structural unemployment is best addressed by:",
+        "options": ["Lower interest rates", "Education and retraining programmes", "Higher minimum wages", "Printing more money"],
+        "answer": 1,
+        "explanation": "Structural unemployment results from a mismatch between workers' skills and job requirements. Retraining and education help workers adapt."
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "topic": "The Phillips Curve",
+    "concept": "The **Phillips Curve** describes a historical inverse relationship between unemployment and inflation: when unemployment is low, inflation tends to be high, and vice versa. This suggests a trade-off for policymakers. However, this relationship broke down in the 1970s with **stagflation** (high unemployment AND high inflation).",
+    "examples": [
+      "In the 1960s UK, the government could 'choose' between 2% inflation with 4% unemployment, or 5% inflation with 2% unemployment — a classic Phillips Curve trade-off.",
+      "The 1970s oil crisis caused stagflation — inflation hit 25% while unemployment also surged. The simple Phillips Curve couldn't explain this.",
+      "Post-2010, many advanced economies had very low unemployment AND low inflation simultaneously, further challenging the traditional Phillips Curve relationship."
+    ],
+    "quiz": [
+      {
+        "question": "According to the original Phillips Curve, if a government reduces unemployment significantly, what should happen to inflation?",
+        "options": ["Inflation falls", "Inflation rises", "Inflation stays the same", "Inflation becomes negative"],
+        "answer": 1,
+        "explanation": "The Phillips Curve predicts an inverse relationship: lower unemployment puts upward pressure on wages and prices, causing higher inflation."
+      },
+      {
+        "question": "What is 'stagflation'?",
+        "options": ["Very low inflation", "High growth and low inflation", "High inflation combined with high unemployment", "Deflation during a boom"],
+        "answer": 2,
+        "explanation": "Stagflation — stagnation plus inflation — occurs when the economy suffers from both high unemployment and high inflation simultaneously."
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "topic": "Public Goods and the Free Rider Problem",
+    "concept": "**Public goods** are **non-excludable** (you can't stop people using them) and **non-rivalrous** (one person's use doesn't reduce availability to others). Because of these properties, private markets underprovide them — people can **free ride** without paying. This is why governments typically provide public goods.",
+    "examples": [
+      "Street lighting is a public good — you can't charge each pedestrian, and one person benefiting doesn't dim the light for others.",
+      "National defence protects everyone in the country equally. No private company could effectively charge each citizen and exclude non-payers.",
+      "Open-source software like Linux is often treated as a public good — anyone can use it, and one person's use doesn't reduce its availability."
+    ],
+    "quiz": [
+      {
+        "question": "Which of these is the best example of a pure public good?",
+        "options": ["A cinema screening", "A public park on a busy day", "National defence", "A toll road"],
+        "answer": 2,
+        "explanation": "National defence is non-excludable (protects everyone) and non-rivalrous (protecting one person doesn't reduce protection for others)."
+      },
+      {
+        "question": "The 'free rider problem' occurs when:",
+        "options": ["Public transport is free", "People benefit from a good without paying for it", "Markets are too competitive", "Prices are set too high"],
+        "answer": 1,
+        "explanation": "Free riders enjoy the benefits of a public good without contributing to its cost, which discourages private provision."
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "topic": "Exchange Rates",
+    "concept": "An **exchange rate** is the price of one currency in terms of another. Under **floating** exchange rates, the value is determined by supply and demand in currency markets. A **strong** currency makes imports cheaper but exports more expensive. Central bank policy, trade balances, and investor confidence all affect exchange rates.",
+    "examples": [
+      "After the Brexit referendum in June 2016, the pound fell from $1.50 to $1.33 in a single day — the market's verdict on economic uncertainty.",
+      "A weak pound makes British exports cheaper abroad: a £50,000 Jaguar that costs $75,000 at $1.50/£ costs only $65,000 at $1.30/£, boosting overseas sales.",
+      "Japanese tourists visiting London benefit from a strong yen — their money goes further. But Japanese exporters suffer because their products become more expensive in the UK."
+    ],
+    "quiz": [
+      {
+        "question": "If the pound strengthens against the euro, British holidaymakers going to France will find:",
+        "options": ["Everything is more expensive", "Everything is cheaper", "No change in prices", "They can't use pounds in France"],
+        "answer": 1,
+        "explanation": "A stronger pound buys more euros, so British tourists get more purchasing power in the eurozone."
+      },
+      {
+        "question": "Which factor would most likely cause a currency to depreciate?",
+        "options": ["Rising interest rates", "A large trade surplus", "Political instability", "Strong economic growth"],
+        "answer": 2,
+        "explanation": "Political instability reduces investor confidence, causing capital outflows and selling of the currency, leading to depreciation."
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "topic": "Behavioural Economics",
+    "concept": "**Behavioural economics** (Kahneman, Thaler) challenges the assumption that people are perfectly rational. It studies how **cognitive biases**, **heuristics**, and **emotions** lead to systematic decision-making errors. **Nudge theory** uses these insights to design choices that steer people toward better decisions without restricting freedom.",
+    "examples": [
+      "The UK's 'Nudge Unit' (Behavioural Insights Team) increased organ donation by switching from opt-in to opt-out — exploiting **default bias**.",
+      "**Loss aversion**: People feel the pain of losing £100 about twice as strongly as the pleasure of gaining £100. This explains why investors hold losing stocks too long.",
+      "Supermarkets place expensive items at eye level and essentials at the back — exploiting our tendency to make impulsive rather than calculated choices."
+    ],
+    "quiz": [
+      {
+        "question": "What does 'loss aversion' predict about a person offered a coin flip — heads you win £110, tails you lose £100?",
+        "options": ["They'll eagerly accept", "Most will reject despite the positive expected value", "They won't understand the offer", "They'll always accept if rational"],
+        "answer": 1,
+        "explanation": "Loss aversion means the pain of potentially losing £100 outweighs the pleasure of gaining £110, so most people reject the bet despite its positive expected value."
+      },
+      {
+        "question": "A 'nudge' in behavioural economics is:",
+        "options": ["A financial penalty", "A mandatory regulation", "A design of choice that encourages better decisions without banning options", "A type of tax"],
+        "answer": 2,
+        "explanation": "Nudges change the choice architecture (e.g., default options, framing) to guide better decisions while preserving freedom of choice."
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "topic": "Income Inequality and the Gini Coefficient",
+    "concept": "**Income inequality** measures how unevenly income is distributed across a population. The **Gini coefficient** ranges from 0 (perfect equality) to 1 (one person has everything). The **Lorenz curve** visualises inequality graphically. Inequality has economic, social, and political consequences.",
+    "examples": [
+      "The UK's Gini coefficient is about 0.35, making it one of the more unequal developed nations. Scandinavian countries average around 0.27.",
+      "In 2024, the richest 1% of Britons owned more wealth than the bottom 70% combined — a statistic that fuels debates about wealth taxes.",
+      "South Africa has one of the world's highest Gini coefficients (~0.63), a legacy of apartheid-era policies that concentrated wealth among a minority."
+    ],
+    "quiz": [
+      {
+        "question": "A country has a Gini coefficient of 0.25. Another has 0.55. Which has greater inequality?",
+        "options": ["The country with 0.25", "The country with 0.55", "They're equal", "Gini doesn't measure inequality"],
+        "answer": 1,
+        "explanation": "A higher Gini coefficient means greater inequality. 0.55 indicates much more uneven income distribution than 0.25."
+      },
+      {
+        "question": "Which policy would most directly reduce income inequality?",
+        "options": ["Cutting corporation tax", "Progressive income taxation", "Deregulating financial markets", "Reducing immigration"],
+        "answer": 1,
+        "explanation": "Progressive taxation charges higher earners a larger percentage, redistributing income and reducing the gap between rich and poor."
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "topic": "The Business Cycle",
+    "concept": "The **business cycle** describes recurring fluctuations in economic activity: **expansion** (growth), **peak** (maximum output), **contraction/recession** (declining output), and **trough** (minimum output). A **recession** is typically defined as two consecutive quarters of negative GDP growth. Cycles are influenced by consumer confidence, investment, and external shocks.",
+    "examples": [
+      "The UK experienced recessions in 1990-91, 2008-09, and 2020. Each had different causes: housing bubble burst, financial crisis, and pandemic.",
+      "During the expansion phase (2013-2019), UK unemployment fell from 8% to 3.8% and house prices rose significantly — classic boom indicators.",
+      "Companies like discount retailers (Aldi, Lidl) and pawnbrokers tend to perform well during recessions, while luxury goods companies suffer."
+    ],
+    "quiz": [
+      {
+        "question": "What typically defines a recession?",
+        "options": ["One quarter of slow growth", "Two consecutive quarters of negative GDP growth", "Rising stock prices", "Low unemployment"],
+        "answer": 1,
+        "explanation": "The standard technical definition of a recession is two consecutive quarters of negative real GDP growth."
+      },
+      {
+        "question": "During which phase of the business cycle is unemployment typically highest?",
+        "options": ["Expansion", "Peak", "Trough", "Recovery"],
+        "answer": 2,
+        "explanation": "Unemployment peaks at or near the trough of the cycle, as businesses have been cutting jobs during the contraction phase."
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "topic": "Quantitative Easing (QE)",
+    "concept": "**Quantitative easing** is an unconventional monetary policy where a central bank buys large quantities of government bonds (and other assets) to inject money into the economy. It's used when interest rates are already near zero and can't be cut further. QE aims to lower long-term interest rates, boost asset prices, and encourage lending.",
+    "examples": [
+      "The Bank of England bought £895 billion of bonds between 2009 and 2021 — nearly 40% of UK GDP — making it the most dramatic monetary intervention in history.",
+      "Critics argue QE inflated house and stock prices, benefiting the wealthy disproportionately. The top 10% of UK households gained an estimated £350,000 from QE-driven asset price rises.",
+      "Japan pioneered QE in 2001 after a decade of deflation, but struggled to generate inflation for over 20 years, questioning QE's effectiveness."
+    ],
+    "quiz": [
+      {
+        "question": "The primary mechanism of QE is:",
+        "options": ["Printing physical banknotes", "Buying government bonds with newly created money", "Raising interest rates", "Cutting taxes"],
+        "answer": 1,
+        "explanation": "QE involves the central bank creating new electronic money to purchase bonds, increasing the money supply and pushing down long-term rates."
+      },
+      {
+        "question": "A common criticism of QE is that it:",
+        "options": ["Reduces the money supply", "Increases inequality by boosting asset prices", "Causes deflation", "Reduces government debt"],
+        "answer": 1,
+        "explanation": "QE tends to inflate asset prices (stocks, property), benefiting those who already own assets — typically wealthier households."
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "topic": "Game Theory Basics",
+    "concept": "**Game theory** studies strategic decision-making where the outcome depends on what others do. The **Prisoner's Dilemma** shows why rational individuals might not cooperate even when it's in their collective interest. A **Nash Equilibrium** is where no player can improve their outcome by changing strategy alone.",
+    "examples": [
+      "OPEC members face a Prisoner's Dilemma: collectively they benefit from restricting oil output (high prices), but each member is tempted to secretly overproduce and free ride on others' restraint.",
+      "Price wars between supermarkets: Tesco and Sainsbury's might both profit from keeping prices stable, but each fears the other will undercut them, so both slash prices.",
+      "Arms races between nations: both countries would be better off not spending on weapons, but neither dares disarm unilaterally — a classic Nash Equilibrium of mutual armament."
+    ],
+    "quiz": [
+      {
+        "question": "In the Prisoner's Dilemma, why do both prisoners typically confess?",
+        "options": ["They want to help the police", "Confessing is the dominant strategy regardless of what the other does", "They always cooperate", "The payoffs encourage silence"],
+        "answer": 1,
+        "explanation": "Each prisoner gets a better personal outcome by confessing regardless of the other's choice, even though mutual silence would be better for both."
+      },
+      {
+        "question": "A Nash Equilibrium is a situation where:",
+        "options": ["Everyone is happy with the outcome", "No player can improve their payoff by unilaterally changing strategy", "The government sets the rules", "Only one player wins"],
+        "answer": 1,
+        "explanation": "At Nash Equilibrium, each player's strategy is optimal given the other players' strategies — no one benefits from deviating alone."
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "topic": "The Multiplier Effect",
+    "concept": "The **multiplier effect** describes how an initial injection of spending into the economy creates a larger final increase in national income. When the government spends £1 million, the recipients spend a portion of it, and those recipients spend a portion of that, creating a ripple effect. The size depends on the **marginal propensity to consume (MPC)**.",
+    "examples": [
+      "The UK government invests £100m building a hospital. Construction workers spend their wages at local shops, shop owners pay suppliers, suppliers pay their staff — the total economic impact might be £250m.",
+      "During COVID, the furlough scheme kept money in workers' pockets, maintaining consumer spending chains that would have collapsed if millions were suddenly unemployed.",
+      "If the MPC is 0.8 (people spend 80% of extra income), the multiplier is 1/(1-0.8) = 5. So £100m of spending creates £500m of total economic activity."
+    ],
+    "quiz": [
+      {
+        "question": "If the marginal propensity to consume is 0.75, what is the spending multiplier?",
+        "options": ["0.75", "1.33", "4", "7.5"],
+        "answer": 2,
+        "explanation": "The multiplier = 1/(1-MPC) = 1/(1-0.75) = 1/0.25 = 4. Each £1 of initial spending creates £4 of total economic activity."
+      },
+      {
+        "question": "The multiplier effect is larger when:",
+        "options": ["People save more of their income", "People spend more of their income", "Interest rates are higher", "Imports are higher"],
+        "answer": 1,
+        "explanation": "A higher MPC means more of each round of income is re-spent rather than saved, creating more rounds of spending and a larger multiplier."
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "topic": "Moral Hazard",
+    "concept": "**Moral hazard** occurs when a party takes more risks because they don't bear the full consequences of those risks. It's a form of **information asymmetry** — one party has more information about their behaviour than the other. It's central to insurance, banking, and government bailouts.",
+    "examples": [
+      "Banks deemed 'too big to fail' may take excessive risks, knowing the government will bail them out — exactly what happened in 2008.",
+      "If your car insurance covers everything with no excess, you might be less careful about where you park or how you drive.",
+      "The IMF lending to countries in financial trouble can create moral hazard — governments may overspend knowing they'll be rescued."
+    ],
+    "quiz": [
+      {
+        "question": "Which scenario best illustrates moral hazard?",
+        "options": ["A homeowner buying fire insurance", "A fully insured driver texting while driving because they won't pay for damage", "A company offering competitive prices", "A bank lending to a reliable borrower"],
+        "answer": 1,
+        "explanation": "The insured driver takes more risk because they're shielded from the financial consequences — the classic moral hazard problem."
+      },
+      {
+        "question": "How do insurance companies typically mitigate moral hazard?",
+        "options": ["By refusing all claims", "Through excesses (deductibles) and no-claims bonuses", "By charging everyone the same premium", "By not insuring anything valuable"],
+        "answer": 1,
+        "explanation": "Excesses make the insured share the cost of claims, and no-claims bonuses reward careful behaviour, both reducing the incentive to take risks."
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "topic": "Marginal Analysis",
+    "concept": "**Marginal analysis** examines the additional (marginal) benefit versus the additional cost of one more unit of an activity. Rational decisions are made at the **margin**: do something if the marginal benefit exceeds the marginal cost. **Diminishing marginal returns** means each additional unit yields less extra output.",
+    "examples": [
+      "A factory hiring one more worker increases output by 10 units (marginal product). If those 10 units sell for £5 each (£50 revenue) and the worker costs £40, hiring them makes sense.",
+      "The first slice of pizza gives enormous satisfaction. The fifth slice? Much less. This is diminishing marginal utility — and it's why people stop eating eventually.",
+      "An airline with empty seats might sell last-minute tickets at £30 even though the average cost per seat is £150. The marginal cost of one more passenger (fuel, snacks) is tiny."
+    ],
+    "quiz": [
+      {
+        "question": "A business should hire another worker if:",
+        "options": ["They like the candidate", "The marginal revenue product exceeds the wage", "Total costs decrease", "They have spare office space"],
+        "answer": 1,
+        "explanation": "If the extra revenue generated by the worker (marginal revenue product) exceeds their cost (wage), hiring them increases profit."
+      },
+      {
+        "question": "Diminishing marginal returns means:",
+        "options": ["Total output falls", "Each additional unit of input adds less to output than the previous one", "Costs always increase", "Profits always fall"],
+        "answer": 1,
+        "explanation": "Diminishing marginal returns: as you add more of one input (holding others constant), each additional unit contributes less additional output."
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "topic": "National Debt vs Budget Deficit",
+    "concept": "The **budget deficit** is the annual gap between government spending and revenue. The **national debt** is the total accumulated borrowing over time. Debt is often measured as a percentage of GDP. Whether debt is 'too high' depends on interest rates, growth rates, and what the money was spent on.",
+    "examples": [
+      "UK national debt exceeded 100% of GDP in 2024 (~£2.7 trillion) for the first time since the 1960s. For context, it was 180% after WWII and was gradually reduced through growth.",
+      "Japan's debt-to-GDP ratio is over 250% — the highest in the developed world — yet it pays very low interest because Japanese institutions hold most of the debt domestically.",
+      "Annual UK debt interest payments reached £100 billion in 2023 — more than the entire defence budget — illustrating why rising rates make high debt problematic."
+    ],
+    "quiz": [
+      {
+        "question": "What is the relationship between the budget deficit and national debt?",
+        "options": ["They're the same thing", "The deficit adds to the debt each year", "Debt causes the deficit", "They're unrelated"],
+        "answer": 1,
+        "explanation": "The national debt is the sum of all past deficits (minus surpluses). Each year's deficit adds to the total stock of debt."
+      },
+      {
+        "question": "Why might a country with 200% debt-to-GDP not be in crisis while one with 80% is?",
+        "options": ["The numbers don't matter", "It depends on interest rates, growth, and who holds the debt", "Higher debt is always better", "Lower debt always causes crises"],
+        "answer": 1,
+        "explanation": "Debt sustainability depends on context: Japan (200%+) has low rates and domestic creditors. Some countries face crises at lower levels due to high rates or foreign creditors."
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "topic": "Market Structures: Oligopoly",
+    "concept": "An **oligopoly** is a market dominated by a few large firms. Key features: high barriers to entry, interdependent decision-making, and potential for **collusion** (secret agreements to fix prices) or **cartel** formation. Firms in oligopolies must consider rivals' reactions to every strategic decision.",
+    "examples": [
+      "The UK grocery market is an oligopoly: Tesco, Sainsbury's, Asda, and Morrisons control about 65% of the market. Each watches the others' pricing closely.",
+      "OPEC is an oil cartel — member countries agree to limit production to keep oil prices high. But cheating is a constant problem (see Game Theory, Day 19).",
+      "The UK mobile network market (EE, Three, O2, Vodafone) is an oligopoly. When one raises data allowances, others quickly match — showing interdependence."
+    ],
+    "quiz": [
+      {
+        "question": "In an oligopoly, firms are 'interdependent' because:",
+        "options": ["They share profits equally", "Each firm's decisions affect and are affected by rivals' decisions", "The government sets all prices", "They produce identical products"],
+        "answer": 1,
+        "explanation": "In oligopoly, because there are few firms, each one's pricing, output, and marketing decisions significantly impact competitors, creating strategic interdependence."
+      },
+      {
+        "question": "A cartel is illegal in most countries because:",
+        "options": ["Competition is bad for consumers", "Price-fixing raises prices and reduces consumer welfare", "It reduces government revenue", "It creates too many jobs"],
+        "answer": 1,
+        "explanation": "Cartels fix prices above competitive levels, reducing output and consumer surplus. They're essentially monopolies with extra steps."
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "topic": "The Labour Market",
+    "concept": "The **labour market** is where workers supply their labour and firms demand it. Wages are determined by supply and demand for labour. **Minimum wages** set a price floor. Key debates include whether minimum wages cause unemployment, the role of unions, and the impact of immigration on wages.",
+    "examples": [
+      "The UK National Living Wage rose to £11.44/hour in 2024. Critics predicted job losses, but employment actually grew — challenging simple supply/demand predictions.",
+      "Tech worker salaries in London average £65,000+ because demand for programming skills far outstrips supply, pushing wages up.",
+      "When Poland joined the EU in 2004, UK firms gained access to motivated workers willing to accept lower wages, increasing labour supply in sectors like agriculture and construction."
+    ],
+    "quiz": [
+      {
+        "question": "According to basic supply and demand theory, a minimum wage above the equilibrium wage should:",
+        "options": ["Increase employment", "Create a labour surplus (unemployment)", "Have no effect", "Lower wages"],
+        "answer": 1,
+        "explanation": "A price floor above equilibrium creates surplus — more people want to work at the higher wage than firms want to hire. However, real-world evidence is more nuanced."
+      },
+      {
+        "question": "Why are doctors typically paid more than cleaners?",
+        "options": ["Doctors work harder", "The supply of qualified doctors is limited relative to demand", "Cleaning is less important", "Government regulation"],
+        "answer": 1,
+        "explanation": "Medical training takes years and is costly, limiting supply. High demand combined with limited supply results in higher wages — basic supply and demand."
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "topic": "Globalisation",
+    "concept": "**Globalisation** is the increasing integration of economies through trade, investment, migration, and technology. It has accelerated since the 1980s. Proponents argue it creates growth and reduces poverty. Critics highlight inequality, environmental damage, job displacement, and cultural homogenisation.",
+    "examples": [
+      "An iPhone contains components from 43 countries. The design is American, chips are Taiwanese, assembly is Chinese, rare earth minerals are from Congo.",
+      "Between 1990 and 2015, globalisation helped lift 1 billion people out of extreme poverty, primarily in China and East Asia.",
+      "The 2021 supply chain crisis showed globalisation's vulnerability — a ship stuck in the Suez Canal disrupted global trade worth £7 billion per day."
+    ],
+    "quiz": [
+      {
+        "question": "Which is a valid criticism of globalisation?",
+        "options": ["It has reduced world poverty", "It can increase inequality within countries", "It always reduces prices", "It eliminates all trade barriers"],
+        "answer": 1,
+        "explanation": "While globalisation reduces global poverty, it can increase inequality within countries as some workers benefit (skilled, mobile) while others lose (manufacturing workers facing competition)."
+      },
+      {
+        "question": "The 'race to the bottom' in globalisation refers to:",
+        "options": ["Countries competing for the fastest shipping", "Countries lowering standards (taxes, regulations) to attract foreign investment", "Consumers seeking the cheapest products", "Workers moving to poorer countries"],
+        "answer": 1,
+        "explanation": "Countries may lower tax rates, environmental standards, or worker protections to attract multinational corporations, potentially harming domestic welfare."
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "topic": "Central Bank Independence",
+    "concept": "**Central bank independence** means the central bank (e.g. Bank of England) operates free from political interference when setting monetary policy. The rationale: politicians face short-term electoral pressures that might lead to inflationary policies. Independent central banks provide credible commitment to low, stable inflation.",
+    "examples": [
+      "The Bank of England was granted operational independence in 1997 by Gordon Brown. Before this, the Chancellor could override interest rate decisions for political gain.",
+      "Turkey's President Erdogan repeatedly fired central bank governors who raised rates (he believes high rates cause inflation — the opposite of mainstream economics). Turkish inflation hit 85% in 2022.",
+      "The US Federal Reserve often raises rates before elections, which is politically unpopular but economically necessary — something politicians would be reluctant to do."
+    ],
+    "quiz": [
+      {
+        "question": "Why might a politician prefer lower interest rates before an election?",
+        "options": ["Lower rates reduce inflation", "Lower rates stimulate borrowing and spending, creating a short-term economic boost", "Voters prefer high interest rates", "It reduces government debt"],
+        "answer": 1,
+        "explanation": "Low rates boost spending and growth in the short term, making voters feel prosperous — even if it causes inflation later after the election."
+      },
+      {
+        "question": "When did the Bank of England become operationally independent?",
+        "options": ["1945", "1979", "1997", "2008"],
+        "answer": 2,
+        "explanation": "Gordon Brown granted the Bank of England operational independence in 1997, one of his first acts as Chancellor."
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "topic": "Poverty Traps and Development Economics",
+    "concept": "A **poverty trap** is a self-reinforcing mechanism that causes poverty to persist. Poor countries can't invest because they're poor, and they stay poor because they can't invest. **Development economics** studies how countries escape poverty. Key debates: aid vs trade, institutions vs geography, the role of corruption.",
+    "examples": [
+      "A child in rural sub-Saharan Africa misses school to fetch water → no education → low-skilled work → poverty → their children also miss school. Breaking this cycle requires infrastructure investment.",
+      "South Korea in 1960 had GDP per capita similar to Ghana. By 2024, South Korea's was $35,000 vs Ghana's $2,400 — institutions, education investment, and export-led growth made the difference.",
+      "Microfinance (pioneered by Muhammad Yunus in Bangladesh) provides small loans to the poor, helping them start businesses and escape the trap of having no collateral for traditional bank loans."
+    ],
+    "quiz": [
+      {
+        "question": "A poverty trap is characterised by:",
+        "options": ["Temporary poverty", "A self-reinforcing cycle where poverty causes conditions that perpetuate poverty", "Government-imposed poverty", "Poverty only in urban areas"],
+        "answer": 1,
+        "explanation": "Poverty traps are vicious cycles: poverty leads to low investment in health/education → low productivity → continued poverty → repeating the cycle."
+      },
+      {
+        "question": "What is the key difference between South Korea's and Ghana's development trajectories since 1960?",
+        "options": ["South Korea has more natural resources", "South Korea invested heavily in education, institutions, and export-oriented industry", "Ghana had too much foreign aid", "Geography alone explains the difference"],
+        "answer": 1,
+        "explanation": "South Korea's government invested massively in education, built strong institutions, and pursued export-led industrialisation — showing that policy choices matter enormously."
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "topic": "Cryptocurrency and Money",
+    "concept": "**Money** serves three functions: a medium of exchange, a store of value, and a unit of account. **Cryptocurrencies** like Bitcoin attempt to fulfil these functions using decentralised blockchain technology rather than government backing. Central banks are developing **CBDCs** (Central Bank Digital Currencies) as a regulated digital alternative.",
+    "examples": [
+      "Bitcoin's price went from $1 in 2011 to $69,000 in 2021, then crashed to $16,000 in 2022. This extreme volatility undermines its function as a 'store of value' or reliable medium of exchange.",
+      "El Salvador adopted Bitcoin as legal tender in 2021. The experiment was widely criticized — most citizens preferred dollars, and the country lost hundreds of millions as Bitcoin's price fell.",
+      "The Bank of England is exploring a 'digital pound' (Britcoin) — a CBDC that would combine the efficiency of digital payments with the stability and trust of central bank money."
+    ],
+    "quiz": [
+      {
+        "question": "Which function of money does Bitcoin most struggle to fulfil?",
+        "options": ["Medium of exchange", "Store of value due to extreme volatility", "Unit of account", "All of the above equally"],
+        "answer": 1,
+        "explanation": "Bitcoin's extreme price volatility (50%+ swings) makes it a poor store of value. You can't reliably save in Bitcoin if it might halve in weeks."
+      },
+      {
+        "question": "What is a CBDC?",
+        "options": ["A type of cryptocurrency like Bitcoin", "A digital currency issued and backed by a central bank", "A commercial bank's digital service", "A blockchain-only payment system"],
+        "answer": 1,
+        "explanation": "CBDCs are digital currencies issued by central banks, combining digital efficiency with the stability and backing of government institutions."
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "topic": "Economics of Climate Change",
+    "concept": "Climate change is the ultimate **market failure** — carbon emissions are a global **negative externality**. Key economic tools: **carbon taxes** (price the externality), **cap and trade** (set emissions limits, let firms trade permits), and **green subsidies**. The **Stern Review** (2006) argued the costs of inaction far exceed the costs of action.",
+    "examples": [
+      "The EU Emissions Trading System (ETS) caps total CO2 emissions and lets companies buy/sell permits. The carbon price rose from €5 in 2017 to €100 in 2023, driving investment in clean energy.",
+      "The UK's Climate Change Act (2008) committed to an 80% emissions reduction by 2050 (later updated to net zero). It's legally binding, creating long-term investment certainty.",
+      "The social cost of carbon (estimated at $50-200 per tonne) represents the economic damage of each tonne of CO2. Without a carbon price, polluters impose this cost on society for free."
+    ],
+    "quiz": [
+      {
+        "question": "Why is climate change considered the 'greatest market failure in history' (Stern Review)?",
+        "options": ["Markets overprice carbon", "The costs of emissions are not reflected in market prices, causing massive overproduction of CO2", "Only governments pollute", "Markets prevent green investment"],
+        "answer": 1,
+        "explanation": "Emitters don't pay the full social cost of their pollution. This negative externality means the market produces far more emissions than is socially optimal."
+      },
+      {
+        "question": "Under a cap-and-trade system, what happens if a company reduces its emissions below its permit allocation?",
+        "options": ["It must return the permits to the government", "It can sell surplus permits to other firms, creating a financial incentive to cut emissions", "Nothing — the permits are fixed", "It faces penalties"],
+        "answer": 1,
+        "explanation": "Companies that cut emissions cheaply can sell surplus permits to those who find it expensive, ensuring total emissions stay under the cap while minimising costs."
+      }
+    ]
+  }
+]
